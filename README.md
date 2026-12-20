@@ -5,7 +5,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/version-1.15.1-6D4AA8.svg" alt="Version 1.15.1">
   <a href="https://www.npmjs.com/package/opencode-engram-learning"><img src="https://img.shields.io/npm/v/opencode-engram-learning?label=npm&color=6D4AA8" alt="npm package"></a>
-  <img src="https://img.shields.io/badge/license-MIT-yellow.svg" alt="MIT License">
+  <img src="https://img.shields.io/badge/license-MITNC--1.0-yellow.svg" alt="MITNC-1.0">
   <img src="https://img.shields.io/badge/selftest-315%2F315-3E7D5A.svg" alt="315/315 checks">
   <a href="gold/assessor-gold.jsonl"><img src="https://img.shields.io/badge/grader%20inflations-0%2F258-3E7D5A.svg" alt="0 of 258 blind judgments graded up — earned on the 86-item set; 89 since v1.14, re-audit enforced by stale-gold"></a>
   <img src="https://img.shields.io/badge/scheduler-FSRS--4.5-6D4AA8.svg" alt="FSRS-4.5">
@@ -455,4 +455,8 @@ If Engram earned its keep, a star helps the next person find it.
 
 ---
 
-<sub>*An <b>engram</b> is the physical trace a memory leaves in neural tissue (Semon, 1904; experimentally located by Josselyn, Tonegawa et al. in the 2010s). Building durable ones is literally this plugin's job.* · MIT license · [changelog](CHANGELOG.md)</sub>
+<sub>*An <b>engram</b> is the physical trace a memory leaves in neural tissue (Semon, 1904; experimentally located by Josselyn, Tonegawa et al. in the 2010s). Building durable ones is literally this plugin's job.* · MITNC-1.0 · [changelog](CHANGELOG.md)</sub>
+
+### License scope
+
+[MITNC-1.0](LICENSE) applies to work owned by nagisanzenin. Other contributors retain their existing terms. See [third-party notices](THIRD-PARTY-NOTICES.md).

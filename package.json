@@ -3,7 +3,7 @@
   "version": "1.15.1",
   "description": "Evidence-based learning engine for OpenCode — learn anything, verify by free recall, schedule with FSRS, adapt from your own data.",
   "type": "module",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "peerDependencies": {
     "@opencode-ai/plugin": "^1.4.3"
   },
@@ -47,6 +47,7 @@
     ]
   },
   "files": [
+    "THIRD-PARTY-NOTICES.md",
     ".opencode-plugin",
     "hooks",
     "skills",
